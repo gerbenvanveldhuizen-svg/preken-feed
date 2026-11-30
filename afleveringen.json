@@ -1,5 +1,61 @@
 [
  {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-oneven-week-avonddienst.mp3|Ds. A.T. Huijser - een Naam die zoveel troost bevat (Zondag 11 )",
+  "kerk": "Rijssen-Noord",
+  "titel": "Ds. A.T. Huijser - een Naam die zoveel troost bevat (Zondag 11 )",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-oneven-week-avonddienst.mp3",
+  "pub": "2026-11-29T17:00:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-oneven-week-avonddienst.mp3|Ds. P.D. den Haan - Geloven in God de Vader (Zondag 9)",
+  "kerk": "Rijssen-West",
+  "titel": "Ds. P.D. den Haan - Geloven in God de Vader (Zondag 9)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-oneven-week-avonddienst.mp3",
+  "pub": "2026-11-29T17:00:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-oneven-week-avonddienst.mp3|Ds. S.W. Janse - Het gebed om dagelijks brood (Zondag 50)",
+  "kerk": "Rijssen-Zuid",
+  "titel": "Ds. S.W. Janse - Het gebed om dagelijks brood (Zondag 50)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-oneven-week-avonddienst.mp3",
+  "pub": "2026-11-29T17:00:00+01:00"
+ },
+ {
+  "guid": "https://www.gergemamersfoort.nl/mp3/2026-11-29-16.30-.-.mp3?download=true|H.C. Zondag 40 Het zesde gebod - Ds. W. Visscher - Genesis 4",
+  "kerk": "Amersfoort",
+  "titel": "H.C. Zondag 40 Het zesde gebod - Ds. W. Visscher - Genesis 4",
+  "url": "https://www.gergemamersfoort.nl/mp3/2026-11-29-16.30-.-.mp3?download=true",
+  "pub": "2026-11-29T16:30:00+01:00"
+ },
+ {
+  "guid": "https://www.gergemamersfoort.nl/mp3/2026-11-29-09.30-.-.mp3?download=true|De moeder aller levenden - Ds. W. Visscher - Genesis 3: 20",
+  "kerk": "Amersfoort",
+  "titel": "De moeder aller levenden - Ds. W. Visscher - Genesis 3 20",
+  "url": "https://www.gergemamersfoort.nl/mp3/2026-11-29-09.30-.-.mp3?download=true",
+  "pub": "2026-11-29T09:30:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-oneven-week-morgendienst.mp3|Ds. A.T. Huijser - Het adventsverlangen van de stervende Jakob (Genesis 49 : 18)",
+  "kerk": "Rijssen-Noord",
+  "titel": "Ds. A.T. Huijser - Het adventsverlangen van de stervende Jakob (Genesis 49 18)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-oneven-week-morgendienst.mp3",
+  "pub": "2026-11-29T09:30:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-oneven-week-morgendienst.mp3|Ds. P.D. den Haan - Verwachting in een drie-enig God (Haggaï 1 – 2 : 6)",
+  "kerk": "Rijssen-West",
+  "titel": "Ds. P.D. den Haan - Verwachting in een drie-enig God (Haggaï 1 – 2 6)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-oneven-week-morgendienst.mp3",
+  "pub": "2026-11-29T09:30:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-oneven-week-morgendienst.mp3|Ds. S.W. Janse - Adventsverlangen naar de Bruidegom (Hooglied 2:8m)",
+  "kerk": "Rijssen-Zuid",
+  "titel": "Ds. S.W. Janse - Adventsverlangen naar de Bruidegom (Hooglied 2 8m)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-oneven-week-morgendienst.mp3",
+  "pub": "2026-11-29T09:30:00+01:00"
+ },
+ {
   "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-weekdienst-avonddienst.mp3|Ds. S.W. Janse - De erfenis van Kanaän (Jozua 13 : 1)",
   "kerk": "Rijssen-Zuid",
   "titel": "Ds. S.W. Janse - De erfenis van Kanaän (Jozua 13 1)",
