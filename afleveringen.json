@@ -1,5 +1,47 @@
 [
  {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-even-week-avonddienst.mp3|Ds. A.T. Huijser - Christus, Gods Gezalfde (Zondag 12 )",
+  "kerk": "Rijssen-Noord",
+  "titel": "Ds. A.T. Huijser - Christus, Gods Gezalfde (Zondag 12 )",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-even-week-avonddienst.mp3",
+  "pub": "2026-12-06T17:00:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-even-week-avonddienst.mp3|Ds. P.D. den Haan - De voorzienigheid van God de Vader (Zondag 10)",
+  "kerk": "Rijssen-West",
+  "titel": "Ds. P.D. den Haan - De voorzienigheid van God de Vader (Zondag 10)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-even-week-avonddienst.mp3",
+  "pub": "2026-12-06T17:00:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-even-week-avonddienst.mp3|Ds. S.W. Janse - De bede om vergeving (Zondag 51)",
+  "kerk": "Rijssen-Zuid",
+  "titel": "Ds. S.W. Janse - De bede om vergeving (Zondag 51)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-even-week-avonddienst.mp3",
+  "pub": "2026-12-06T17:00:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-even-week-morgendienst.mp3|Ds. A.T. Huijser - Een profetie van Christus’ komst (Jesaja 11 : 1)",
+  "kerk": "Rijssen-Noord",
+  "titel": "Ds. A.T. Huijser - Een profetie van Christus’ komst (Jesaja 11 1)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-even-week-morgendienst.mp3",
+  "pub": "2026-12-06T09:30:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-even-week-morgendienst.mp3|Ds. P.D. den Haan - De Verwachting komt (Haggaï 2:8)",
+  "kerk": "Rijssen-West",
+  "titel": "Ds. P.D. den Haan - De Verwachting komt (Haggaï 2 8)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-even-week-morgendienst.mp3",
+  "pub": "2026-12-06T09:30:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-even-week-morgendienst.mp3|Ds. S.W. Janse - De komst tot Zijn tempel (Maleachi 3 : 1)",
+  "kerk": "Rijssen-Zuid",
+  "titel": "Ds. S.W. Janse - De komst tot Zijn tempel (Maleachi 3 1)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-even-week-morgendienst.mp3",
+  "pub": "2026-12-06T09:30:00+01:00"
+ },
+ {
   "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-weekdienst-avonddienst.mp3|Ds. A.T. Huijser - Elia, van de Karmel naar de woestijn (1 Koningen 19 : 1 t/m 5a )",
   "kerk": "Rijssen-Noord",
   "titel": "Ds. A.T. Huijser - Elia, van de Karmel naar de woestijn (1 Koningen 19 1 t m 5a )",
