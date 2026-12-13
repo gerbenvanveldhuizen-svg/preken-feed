@@ -8,13 +8,20 @@
   <itunes:block>Yes</itunes:block>
   <itunes:image href="https://gerbenvanveldhuizen-svg.github.io/preken-feed/icoon.png"/>
   <image><url>https://gerbenvanveldhuizen-svg.github.io/preken-feed/icoon.png</url><title>Preken Amersfoort en Rijssen</title><link>https://www.gergemamersfoort.nl/kerkdiensten/preken-naluisteren</link></image>
-  <lastBuildDate>Sat, 12 Dec 2026 21:30:45 +0100</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 20:47:05 +0100</lastBuildDate>
   <item>
    <title>Rijssen-Zuid: Ds. S.W. Janse - De erfenis voor Kaleb (Jozua 14 14)</title>
    <description>Rijssen-Zuid - Ds. S.W. Janse - De erfenis voor Kaleb (Jozua 14 14)</description>
    <guid isPermaLink="false">https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-weekdienst-avonddienst.mp3|Ds. S.W. Janse - De erfenis voor Kaleb (Jozua 14 : 14)</guid>
    <pubDate>Wed, 09 Dec 2026 19:30:00 +0100</pubDate>
    <enclosure url="https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-weekdienst-avonddienst.mp3" length="0" type="audio/mpeg"/>
+  </item>
+  <item>
+   <title>Amersfoort: Vreest de Heere - Ds. W. Visscher - Jozua 24 1-28</title>
+   <description>Amersfoort - Vreest de Heere - Ds. W. Visscher - Jozua 24 1-28</description>
+   <guid isPermaLink="false">https://www.gergemamersfoort.nl/mp3/2026-12-09-19.30-.-.mp3?download=true|Vreest de Heere - Ds. W. Visscher - Jozua 24: 1-28</guid>
+   <pubDate>Wed, 09 Dec 2026 19:30:00 +0100</pubDate>
+   <enclosure url="https://www.gergemamersfoort.nl/mp3/2026-12-09-19.30-.-.mp3?download=true" length="0" type="audio/mpeg"/>
   </item>
   <item>
    <title>Rijssen-Noord: Ds. A.T. Huijser - Christus, Gods Gezalfde (Zondag 12 )</title>
