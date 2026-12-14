@@ -1,5 +1,61 @@
 [
  {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-oneven-week-avonddienst.mp3|Ds. A.T. Huijser - Gods Zoon en Gods kinderen (Zondag 13 )",
+  "kerk": "Rijssen-Noord",
+  "titel": "Ds. A.T. Huijser - Gods Zoon en Gods kinderen (Zondag 13 )",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-oneven-week-avonddienst.mp3",
+  "pub": "2026-12-13T17:00:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-oneven-week-avonddienst.mp3|Ds. P.D. den Haan - De Naam Jezus (Zondag 11)",
+  "kerk": "Rijssen-West",
+  "titel": "Ds. P.D. den Haan - De Naam Jezus (Zondag 11)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-oneven-week-avonddienst.mp3",
+  "pub": "2026-12-13T17:00:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-oneven-week-avonddienst.mp3|Ds. S.W. Janse - Het slot van het volmaakte gebed (Zondag 52)",
+  "kerk": "Rijssen-Zuid",
+  "titel": "Ds. S.W. Janse - Het slot van het volmaakte gebed (Zondag 52)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-oneven-week-avonddienst.mp3",
+  "pub": "2026-12-13T17:00:00+01:00"
+ },
+ {
+  "guid": "https://www.gergemamersfoort.nl/mp3/2026-12-13-16.30-.-.mp3?download=true|H.C. Zondag 41 Het zevende gebod - Ds. W. Visscher - Lezen: Genesis 2",
+  "kerk": "Amersfoort",
+  "titel": "H.C. Zondag 41 Het zevende gebod - Ds. W. Visscher - Lezen Genesis 2",
+  "url": "https://www.gergemamersfoort.nl/mp3/2026-12-13-16.30-.-.mp3?download=true",
+  "pub": "2026-12-13T16:30:00+01:00"
+ },
+ {
+  "guid": "https://www.gergemamersfoort.nl/mp3/2026-12-13-09.30-.-.mp3?download=true|De beloofde Zaligmaker - Ds. W. Visscher - Mattheus 1: 21",
+  "kerk": "Amersfoort",
+  "titel": "De beloofde Zaligmaker - Ds. W. Visscher - Mattheus 1 21",
+  "url": "https://www.gergemamersfoort.nl/mp3/2026-12-13-09.30-.-.mp3?download=true",
+  "pub": "2026-12-13T09:30:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-oneven-week-morgendienst.mp3|Ds. A.T. Huijser - Maria in God verheugd (Lukas 1 : 46 t/m48a)",
+  "kerk": "Rijssen-Noord",
+  "titel": "Ds. A.T. Huijser - Maria in God verheugd (Lukas 1 46 t m48a)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-oneven-week-morgendienst.mp3",
+  "pub": "2026-12-13T09:30:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-oneven-week-morgendienst.mp3|Ds. P.D. den Haan - Bediening Heilige Doop Een loflied over de gekomen Messias (Lukas 1:69)",
+  "kerk": "Rijssen-West",
+  "titel": "Ds. P.D. den Haan - Bediening Heilige Doop Een loflied over de gekomen Messias (Lukas 1 69)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-oneven-week-morgendienst.mp3",
+  "pub": "2026-12-13T09:30:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-oneven-week-morgendienst.mp3|Ds. S.W. Janse - Bediening Heilige Doop De naam Immanuel (Mattheüs 1 : 23b)",
+  "kerk": "Rijssen-Zuid",
+  "titel": "Ds. S.W. Janse - Bediening Heilige Doop De naam Immanuel (Mattheüs 1 23b)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-oneven-week-morgendienst.mp3",
+  "pub": "2026-12-13T09:30:00+01:00"
+ },
+ {
   "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-weekdienst-avonddienst.mp3|Ds. S.W. Janse - De erfenis voor Kaleb (Jozua 14 : 14)",
   "kerk": "Rijssen-Zuid",
   "titel": "Ds. S.W. Janse - De erfenis voor Kaleb (Jozua 14 14)",
@@ -35,6 +91,13 @@
   "pub": "2026-12-06T17:00:00+01:00"
  },
  {
+  "guid": "https://www.gergemamersfoort.nl/mp3/2026-12-06-16.30-.-.mp3?download=true|De huisplanten Gods - Leesdienst - Psalm 92: 14",
+  "kerk": "Amersfoort",
+  "titel": "De huisplanten Gods - Leesdienst - Psalm 92 14",
+  "url": "https://www.gergemamersfoort.nl/mp3/2026-12-06-16.30-.-.mp3?download=true",
+  "pub": "2026-12-06T16:30:00+01:00"
+ },
+ {
   "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-even-week-morgendienst.mp3|Ds. A.T. Huijser - Een profetie van Christus’ komst (Jesaja 11 : 1)",
   "kerk": "Rijssen-Noord",
   "titel": "Ds. A.T. Huijser - Een profetie van Christus’ komst (Jesaja 11 1)",
@@ -53,6 +116,13 @@
   "kerk": "Rijssen-Zuid",
   "titel": "Ds. S.W. Janse - De komst tot Zijn tempel (Maleachi 3 1)",
   "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-even-week-morgendienst.mp3",
+  "pub": "2026-12-06T09:30:00+01:00"
+ },
+ {
+  "guid": "https://www.gergemamersfoort.nl/mp3/2026-12-06-09.30-.-.mp3?download=true|Een enige Herder - Leesdienst - Ez. 34: 23",
+  "kerk": "Amersfoort",
+  "titel": "Een enige Herder - Leesdienst - Ez. 34 23",
+  "url": "https://www.gergemamersfoort.nl/mp3/2026-12-06-09.30-.-.mp3?download=true",
   "pub": "2026-12-06T09:30:00+01:00"
  },
  {
