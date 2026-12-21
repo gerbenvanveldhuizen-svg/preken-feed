@@ -1,9 +1,51 @@
 [
  {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-even-week-avonddienst.mp3|Ds. A.T. Huijser - Christus’ ontvangenis en geboorte (Zondag 14 )",
+  "kerk": "Rijssen-Noord",
+  "titel": "Ds. A.T. Huijser - Christus’ ontvangenis en geboorte (Zondag 14 )",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-even-week-avonddienst.mp3",
+  "pub": "2026-12-20T17:00:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-even-week-avonddienst.mp3|Ds. S.W. Janse - Adventsverlangen naar de Bruidegom (Hooglied 2:8m )",
+  "kerk": "Rijssen-West",
+  "titel": "Ds. S.W. Janse - Adventsverlangen naar de Bruidegom (Hooglied 2 8m )",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-even-week-avonddienst.mp3",
+  "pub": "2026-12-20T17:00:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-even-week-avonddienst.mp3|Ds. A. Schreuder - Wie zegt gij dat Ik ben? (Mattheüs 16: 15 – 17 )",
+  "kerk": "Rijssen-Zuid",
+  "titel": "Ds. A. Schreuder - Wie zegt gij dat Ik ben (Mattheüs 16 15 – 17 )",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-even-week-avonddienst.mp3",
+  "pub": "2026-12-20T17:00:00+01:00"
+ },
+ {
   "guid": "https://www.gergemamersfoort.nl/mp3/2026-12-20-09.30----.mp3?download=true|Deze zal groot zijn - Ds. W. Visscher - Lukas 1: 32a",
   "kerk": "Amersfoort",
   "titel": "Deze zal groot zijn - Ds. W. Visscher - Lukas 1 32a",
   "url": "https://www.gergemamersfoort.nl/mp3/2026-12-20-09.30----.mp3?download=true",
+  "pub": "2026-12-20T09:30:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-even-week-morgendienst.mp3|Ds. A.T. Huijser - Advent op Patmos (Openbaring 22: 20)",
+  "kerk": "Rijssen-Noord",
+  "titel": "Ds. A.T. Huijser - Advent op Patmos (Openbaring 22 20)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-even-week-morgendienst.mp3",
+  "pub": "2026-12-20T09:30:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-even-week-morgendienst.mp3|Ds. S.W. Janse - Het licht der wereld (Johannes 8 : 12)",
+  "kerk": "Rijssen-West",
+  "titel": "Ds. S.W. Janse - Het licht der wereld (Johannes 8 12)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-even-week-morgendienst.mp3",
+  "pub": "2026-12-20T09:30:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-even-week-morgendienst.mp3|Ds. A. Schreuder - De aankodiging van de wegbereider (Lukas 1: 13 – 17)",
+  "kerk": "Rijssen-Zuid",
+  "titel": "Ds. A. Schreuder - De aankodiging van de wegbereider (Lukas 1 13 – 17)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-even-week-morgendienst.mp3",
   "pub": "2026-12-20T09:30:00+01:00"
  },
  {
