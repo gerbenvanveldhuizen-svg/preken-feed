@@ -8,7 +8,7 @@
   <itunes:block>Yes</itunes:block>
   <itunes:image href="https://gerbenvanveldhuizen-svg.github.io/preken-feed/icoon.png"/>
   <image><url>https://gerbenvanveldhuizen-svg.github.io/preken-feed/icoon.png</url><title>Preken Amersfoort en Rijssen</title><link>https://www.gergemamersfoort.nl/kerkdiensten/preken-naluisteren</link></image>
-  <lastBuildDate>Tue, 22 Dec 2026 00:29:46 +0100</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 13:28:59 +0100</lastBuildDate>
   <item>
    <title>Rijssen-Noord: Ds. A.T. Huijser - Christus’ ontvangenis en geboorte (Zondag 14 )</title>
    <description>Rijssen-Noord - Ds. A.T. Huijser - Christus’ ontvangenis en geboorte (Zondag 14 )</description>
@@ -29,6 +29,20 @@
    <guid isPermaLink="false">https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-even-week-avonddienst.mp3|Ds. A. Schreuder - Wie zegt gij dat Ik ben? (Mattheüs 16: 15 – 17 )</guid>
    <pubDate>Sun, 20 Dec 2026 17:00:00 +0100</pubDate>
    <enclosure url="https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-even-week-avonddienst.mp3" length="0" type="audio/mpeg"/>
+  </item>
+  <item>
+   <title>Amersfoort: De gehoorzaamheid van Maria - Ds. W. Visscher - Lukas 1 38</title>
+   <description>Amersfoort - De gehoorzaamheid van Maria - Ds. W. Visscher - Lukas 1 38</description>
+   <guid isPermaLink="false">https://www.gergemamersfoort.nl/mp3/2026-12-20-16.30-.-.mp3?download=true|De gehoorzaamheid van Maria - Ds. W. Visscher - Lukas 1: 38</guid>
+   <pubDate>Sun, 20 Dec 2026 16:30:00 +0100</pubDate>
+   <enclosure url="https://www.gergemamersfoort.nl/mp3/2026-12-20-16.30-.-.mp3?download=true" length="0" type="audio/mpeg"/>
+  </item>
+  <item>
+   <title>Amersfoort: De gehoorzaamheid van Maria - Ds. W. Visser - Lukas 1 38 (normalized)</title>
+   <description>Amersfoort - De gehoorzaamheid van Maria - Ds. W. Visser - Lukas 1 38 (normalized)</description>
+   <guid isPermaLink="false">https://www.gergemamersfoort.nl/mp3/2026-12-20-16.30-.--normalized.mp3?download=true|De gehoorzaamheid van Maria - Ds. W. Visser - Lukas 1: 38 (normalized)</guid>
+   <pubDate>Sun, 20 Dec 2026 16:30:00 +0100</pubDate>
+   <enclosure url="https://www.gergemamersfoort.nl/mp3/2026-12-20-16.30-.--normalized.mp3?download=true" length="0" type="audio/mpeg"/>
   </item>
   <item>
    <title>Amersfoort: Deze zal groot zijn - Ds. W. Visscher - Lukas 1 32a</title>
