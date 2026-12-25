@@ -1,5 +1,47 @@
 [
  {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-kerst-middagdienst.mp3|1e Kerstdag Ds. A.T. Huijser Morgendienst : De geloofsgang van de herders (Lukas 2 : 16) Middagdienst: De genade van de Heere Jezus Christus( 2 Korinthe 8 : 9 )",
+  "kerk": "Rijssen-Noord",
+  "titel": "1e Kerstdag Ds. A.T. Huijser Morgendienst De geloofsgang van de herders (Lukas 2 16) Middagdienst De genade van de Heere Jezus Christus( 2 Korinthe 8 9 )",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-kerst-middagdienst.mp3",
+  "pub": "2026-12-25T12:00:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-kerst-middagdienst.mp3|1e Kerstdag Ds. P.D. den Haan Morgendienst : Het Kind in de kribbe(Lukas 2 : 6,7) Middagdienst: Anna de profetes(Lukas 2 : 36 – 38 )",
+  "kerk": "Rijssen-West",
+  "titel": "1e Kerstdag Ds. P.D. den Haan Morgendienst Het Kind in de kribbe(Lukas 2 6,7) Middagdienst Anna de profetes(Lukas 2 36 – 38 )",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-kerst-middagdienst.mp3",
+  "pub": "2026-12-25T12:00:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-kerst-middagdienst.mp3|1e Kerstdag Ds. S.W. Janse Morgendienst : Het Kind in de kribbe(Lukas 2 : 7m) Middagdienst: Het Licht der wereld(Johannus  8 : 12 )",
+  "kerk": "Rijssen-Zuid",
+  "titel": "1e Kerstdag Ds. S.W. Janse Morgendienst Het Kind in de kribbe(Lukas 2 7m) Middagdienst Het Licht der wereld(Johannus 8 12 )",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-kerst-middagdienst.mp3",
+  "pub": "2026-12-25T12:00:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-kerst-morgendienst.mp3|Ds. A.T. Huijser - De geloofsgang van de herders (Lukas 2 : 16) Middagdienst: De genade van de Heere Jezus Christus( 2 Korinthe 8 : 9 )",
+  "kerk": "Rijssen-Noord",
+  "titel": "Ds. A.T. Huijser - De geloofsgang van de herders (Lukas 2 16) Middagdienst De genade van de Heere Jezus Christus( 2 Korinthe 8 9 )",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-kerst-morgendienst.mp3",
+  "pub": "2026-12-25T09:30:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-kerst-morgendienst.mp3|Ds. P.D. den Haan - Het Kind in de kribbe(Lukas 2 : 6,7) Middagdienst: Anna de profetes(Lukas 2 : 36 – 38 )",
+  "kerk": "Rijssen-West",
+  "titel": "Ds. P.D. den Haan - Het Kind in de kribbe(Lukas 2 6,7) Middagdienst Anna de profetes(Lukas 2 36 – 38 )",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-kerst-morgendienst.mp3",
+  "pub": "2026-12-25T09:30:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-kerst-morgendienst.mp3|Ds. S.W. Janse - Het Kind in de kribbe(Lukas 2 : 7m) Middagdienst: Het Licht der wereld(Johannus  8 : 12 )",
+  "kerk": "Rijssen-Zuid",
+  "titel": "Ds. S.W. Janse - Het Kind in de kribbe(Lukas 2 7m) Middagdienst Het Licht der wereld(Johannus 8 12 )",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-kerst-morgendienst.mp3",
+  "pub": "2026-12-25T09:30:00+01:00"
+ },
+ {
   "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-even-week-avonddienst.mp3|Ds. A.T. Huijser - Christus’ ontvangenis en geboorte (Zondag 14 )",
   "kerk": "Rijssen-Noord",
   "titel": "Ds. A.T. Huijser - Christus’ ontvangenis en geboorte (Zondag 14 )",
