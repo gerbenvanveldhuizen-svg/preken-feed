@@ -1,5 +1,61 @@
 [
  {
+  "guid": "https://www.gergemamersfoort.nl/mp3/2026-12-31-19.30-.--onbewerkt.mp3?download=true|Ds. W. Visscher - Psalm 102: 11 en 12",
+  "kerk": "Amersfoort",
+  "titel": "Ds. W. Visscher - Psalm 102 11 en 12",
+  "url": "https://www.gergemamersfoort.nl/mp3/2026-12-31-19.30-.--onbewerkt.mp3?download=true",
+  "pub": "2027-01-31T19:30:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-nieuwjaarsdienst.mp3|Nieuwjaarsdag Morgendienst : GEEN OPNAME BESCHIKBAAR Een tijdwoord op de nieuwjaarsmorgen (2 Korinthe  6 : 2)",
+  "kerk": "Rijssen-Noord",
+  "titel": "Nieuwjaarsdag Morgendienst GEEN OPNAME BESCHIKBAAR Een tijdwoord op de nieuwjaarsmorgen (2 Korinthe 6 2)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-nieuwjaarsdienst.mp3",
+  "pub": "2027-01-01T12:00:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-nieuwjaarsdienst.mp3|Nieuwjaarsdag Morgendienst : De engel met een boodschap over Babylon (Openbaring 14 : 1 – 8)",
+  "kerk": "Rijssen-West",
+  "titel": "Nieuwjaarsdag Morgendienst De engel met een boodschap over Babylon (Openbaring 14 1 – 8)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-nieuwjaarsdienst.mp3",
+  "pub": "2027-01-01T12:00:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-nieuwjaarsdienst.mp3|Nieuwjaarsdag Morgendienst : Gods spreken over het einde (Openbaring 21:6b)",
+  "kerk": "Rijssen-Zuid",
+  "titel": "Nieuwjaarsdag Morgendienst Gods spreken over het einde (Openbaring 21 6b)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-nieuwjaarsdienst.mp3",
+  "pub": "2027-01-01T12:00:00+01:00"
+ },
+ {
+  "guid": "https://www.gergemamersfoort.nl/mp3/2027-01-01-09.30-.-.mp3?download=true|Maar Gij zijt Dezelfde - Ds. W. Visscher - Psalm 102:28",
+  "kerk": "Amersfoort",
+  "titel": "Maar Gij zijt Dezelfde - Ds. W. Visscher - Psalm 102 28",
+  "url": "https://www.gergemamersfoort.nl/mp3/2027-01-01-09.30-.-.mp3?download=true",
+  "pub": "2027-01-01T10:00:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-oudjaarsdienst.mp3|Ds. A.T. Huijser - Oudjaarsdag Middagdienst: Gods genadegericht op de Oudejaarsavond (Jesaja 1 : 18)",
+  "kerk": "Rijssen-Noord",
+  "titel": "Ds. A.T. Huijser - Oudjaarsdag Middagdienst Gods genadegericht op de Oudejaarsavond (Jesaja 1 18)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-oudjaarsdienst.mp3",
+  "pub": "2026-12-31T12:00:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-oudjaarsdienst.mp3|Ds. P.D. den Haan - Oudjaarsdag Middagdienst: De engel met het Evangelie (Openbaring 14 : 6,7)",
+  "kerk": "Rijssen-West",
+  "titel": "Ds. P.D. den Haan - Oudjaarsdag Middagdienst De engel met het Evangelie (Openbaring 14 6,7)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-west-oudjaarsdienst.mp3",
+  "pub": "2026-12-31T12:00:00+01:00"
+ },
+ {
+  "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-oudjaarsdienst.mp3|Ds. S.W. Janse - Oudjaarsdag Middagdienst: Gods spreken over het einde (Openbaring 21:6a)",
+  "kerk": "Rijssen-Zuid",
+  "titel": "Ds. S.W. Janse - Oudjaarsdag Middagdienst Gods spreken over het einde (Openbaring 21 6a)",
+  "url": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-zuid-oudjaarsdienst.mp3",
+  "pub": "2026-12-31T12:00:00+01:00"
+ },
+ {
   "guid": "https://meeluisteren.gergemrijssen.nl/opname/public/rijssen-noord-oneven-week-avonddienst1.mp3|Ds. J. Janse - Hemelse vreugde uit engelenmonden ( Lukas 2 : 14 )",
   "kerk": "Rijssen-Noord",
   "titel": "Ds. J. Janse - Hemelse vreugde uit engelenmonden ( Lukas 2 14 )",
